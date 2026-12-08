@@ -5278,6 +5278,10 @@ msgstr "Impossible de charger cette page. Réessayez."
 msgid "Couldn't load your wallet"
 msgstr "Impossible de charger votre portefeuille"
 
+#: apps/mobile/app/(settings)/messaging.tsx
+msgid "Couldn't open {app}. Send the code manually."
+msgstr ""
+
 #: apps/mobile/components/thread/thread-error-notice.tsx
 msgid "Couldn't refresh. Showing the last loaded messages."
 msgstr "Impossible d'actualiser. Affichage des derniers messages chargés."
@@ -10471,6 +10475,10 @@ msgstr "Demande de fusion"
 msgid "Put your bots to work"
 msgstr "Mettez vos bots au travail"
 
+#: apps/web/src/pages/settings/MessagingSettingsPanel.tsx
+msgid "QR code to open {app}"
+msgstr ""
+
 #: apps/mobile/app/(settings)/general.tsx
 msgid "Questions, approvals, takeover"
 msgstr "Questions, approbations, interventions"
@@ -11755,6 +11763,10 @@ msgstr "Enregistrement en cours…"
 #: apps/web/src/lib/calls/call-session.ts
 msgid "Say yes or no, or answer in a sentence."
 msgstr "Dites oui ou non, ou répondez en une phrase."
+
+#: apps/web/src/pages/settings/MessagingSettingsPanel.tsx
+msgid "Scan or open {app} to send <0>{code}</0> to <1>{address}</1> within 10 minutes."
+msgstr ""
 
 #: packages/i18n/src/app-icon.ts
 msgid "Scarf"

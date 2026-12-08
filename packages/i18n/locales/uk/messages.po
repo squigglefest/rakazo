@@ -5273,6 +5273,10 @@ msgstr "Не вдалося завантажити цю сторінку. Спр
 msgid "Couldn't load your wallet"
 msgstr "Не вдалося завантажити ваш гаманець"
 
+#: apps/mobile/app/(settings)/messaging.tsx
+msgid "Couldn't open {app}. Send the code manually."
+msgstr ""
+
 #: apps/mobile/components/thread/thread-error-notice.tsx
 msgid "Couldn't refresh. Showing the last loaded messages."
 msgstr "Не вдалося оновити. Показано останні завантажені повідомлення."
@@ -10466,6 +10470,10 @@ msgstr "Pull-запит"
 msgid "Put your bots to work"
 msgstr "Запряжіть своїх ботів до роботи"
 
+#: apps/web/src/pages/settings/MessagingSettingsPanel.tsx
+msgid "QR code to open {app}"
+msgstr ""
+
 #: apps/mobile/app/(settings)/general.tsx
 msgid "Questions, approvals, takeover"
 msgstr "Запитання, схвалення, втручання"
@@ -11750,6 +11758,10 @@ msgstr "Зберігаємо…"
 #: apps/web/src/lib/calls/call-session.ts
 msgid "Say yes or no, or answer in a sentence."
 msgstr "Скажіть «так» або «ні» чи дайте відповідь реченням."
+
+#: apps/web/src/pages/settings/MessagingSettingsPanel.tsx
+msgid "Scan or open {app} to send <0>{code}</0> to <1>{address}</1> within 10 minutes."
+msgstr ""
 
 #: packages/i18n/src/app-icon.ts
 msgid "Scarf"

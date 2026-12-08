@@ -5278,6 +5278,10 @@ msgstr "Bu sayfa yüklenemedi. Tekrar deneyin."
 msgid "Couldn't load your wallet"
 msgstr "Cüzdanın yüklenemedi"
 
+#: apps/mobile/app/(settings)/messaging.tsx
+msgid "Couldn't open {app}. Send the code manually."
+msgstr ""
+
 #: apps/mobile/components/thread/thread-error-notice.tsx
 msgid "Couldn't refresh. Showing the last loaded messages."
 msgstr "Yenilenemedi. Son yüklenen mesajlar gösteriliyor."
@@ -10471,6 +10475,10 @@ msgstr "Çekme isteği"
 msgid "Put your bots to work"
 msgstr "Botlarını işe koy"
 
+#: apps/web/src/pages/settings/MessagingSettingsPanel.tsx
+msgid "QR code to open {app}"
+msgstr ""
+
 #: apps/mobile/app/(settings)/general.tsx
 msgid "Questions, approvals, takeover"
 msgstr "Sorular, onaylar, kontrolü devralma"
@@ -11755,6 +11763,10 @@ msgstr "Kaydediliyor…"
 #: apps/web/src/lib/calls/call-session.ts
 msgid "Say yes or no, or answer in a sentence."
 msgstr "Evet ya da hayır de veya bir cümleyle yanıtla."
+
+#: apps/web/src/pages/settings/MessagingSettingsPanel.tsx
+msgid "Scan or open {app} to send <0>{code}</0> to <1>{address}</1> within 10 minutes."
+msgstr ""
 
 #: packages/i18n/src/app-icon.ts
 msgid "Scarf"

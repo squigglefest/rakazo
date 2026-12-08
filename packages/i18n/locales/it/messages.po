@@ -5272,6 +5272,10 @@ msgstr "Impossibile caricare questa pagina. Riprova."
 msgid "Couldn't load your wallet"
 msgstr "Impossibile caricare il tuo portafoglio"
 
+#: apps/mobile/app/(settings)/messaging.tsx
+msgid "Couldn't open {app}. Send the code manually."
+msgstr ""
+
 #: apps/mobile/components/thread/thread-error-notice.tsx
 msgid "Couldn't refresh. Showing the last loaded messages."
 msgstr "Impossibile aggiornare. Mostro gli ultimi messaggi caricati."
@@ -10465,6 +10469,10 @@ msgstr "Pull request"
 msgid "Put your bots to work"
 msgstr "Metti al lavoro i tuoi bot"
 
+#: apps/web/src/pages/settings/MessagingSettingsPanel.tsx
+msgid "QR code to open {app}"
+msgstr ""
+
 #: apps/mobile/app/(settings)/general.tsx
 msgid "Questions, approvals, takeover"
 msgstr "Domande, approvazioni, subentro"
@@ -11749,6 +11757,10 @@ msgstr "Salvataggio…"
 #: apps/web/src/lib/calls/call-session.ts
 msgid "Say yes or no, or answer in a sentence."
 msgstr "Rispondi sì o no, oppure con una frase."
+
+#: apps/web/src/pages/settings/MessagingSettingsPanel.tsx
+msgid "Scan or open {app} to send <0>{code}</0> to <1>{address}</1> within 10 minutes."
+msgstr ""
 
 #: packages/i18n/src/app-icon.ts
 msgid "Scarf"
